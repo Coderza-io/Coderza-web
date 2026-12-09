@@ -6,7 +6,7 @@
   "scripts": {
     "dev": "vite --port=3000 --host=0.0.0.0",
     "build": "vite build",
-    "build:gh-pages": "VITE_BASE_PATH=/Coderza-web/ vite build && cp dist/index.html dist/404.html && mkdir -p dist/products dist/products/counterpos/features dist/products/counterpos/privacy dist/products/counterpos/support && cp dist/index.html dist/products/index.html && cp dist/index.html dist/products/counterpos/index.html && cp dist/index.html dist/products/counterpos/features/index.html && cp dist/index.html dist/products/counterpos/privacy/index.html && cp dist/index.html dist/products/counterpos/support/index.html",
+    "build:gh-pages": "VITE_BASE_PATH=/Coderza-web/ vite build && cp dist/index.html dist/404.html && mkdir -p dist/products dist/products/counterpos/features dist/products/counterpos/privacy dist/products/counterpos/support dist/products/counterpos/terms && cp dist/index.html dist/products/index.html && cp dist/index.html dist/products/counterpos/index.html && cp dist/index.html dist/products/counterpos/features/index.html && cp dist/index.html dist/products/counterpos/privacy/index.html && cp dist/index.html dist/products/counterpos/support/index.html && cp dist/index.html dist/products/counterpos/terms/index.html",
     "preview": "vite preview",
     "clean": "rm -rf dist server.js",
     "lint": "tsc --noEmit"
