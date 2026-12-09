@@ -31,6 +31,11 @@ const ROUTE_META: Record<string, { title: string; description: string }> = {
     description:
       'Tell Coderza what you are building. Reach out directly by email or visit our official Facebook Page to discuss your website or web application.',
   },
+  '/products': { title: 'Products — Coderza', description: 'Software products developed by Coderza.' },
+  '/products/counterpos': { title: 'CounterPOS — Offline Point of Sale for Windows', description: 'CounterPOS is an offline Windows point-of-sale application for small and medium-sized shops.' },
+  '/products/counterpos/features': { title: 'CounterPOS Features — Sales, Stock and Backups', description: 'Explore CounterPOS sales, inventory, customer, supplier, reporting and Google Drive backup features.' },
+  '/products/counterpos/privacy': { title: 'CounterPOS Privacy Policy — Coderza', description: 'How CounterPOS handles shop information and Google Drive backup data.' },
+  '/products/counterpos/support': { title: 'CounterPOS Support — Coderza', description: 'Contact Coderza for CounterPOS product, technical and privacy support.' },
   '/privacy': {
     title: 'Privacy Policy — Coderza Digital Studio',
     description:
