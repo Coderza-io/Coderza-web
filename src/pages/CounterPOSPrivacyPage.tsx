@@ -67,6 +67,7 @@ export function CounterPOSPrivacyPage() {
         <div className="mt-12 border-t border-white/10 pt-8 flex flex-wrap gap-3">
           <Button href="/products/counterpos" variant="secondary">CounterPOS home</Button>
           <Button href="/products/counterpos/support" variant="primary">Contact support</Button>
+          <Button href="/products/counterpos/terms" variant="secondary">Read terms of service</Button>
         </div>
       </div>
     </section>
