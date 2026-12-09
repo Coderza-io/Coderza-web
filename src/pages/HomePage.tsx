@@ -297,6 +297,39 @@ export function HomePage() {
         </div>
       </section>
 
+
+      {/* Section 06 — Coderza Products */}
+      <section className="bg-[#17101F] border-t border-white/10 py-16 sm:py-24 lg:py-28">
+        <div className="max-w-[1200px] mx-auto px-5 sm:px-6 lg:px-12">
+          <div className="flex flex-col sm:flex-row sm:items-end sm:justify-between gap-6 mb-10">
+            <div>
+              <p className="font-[family-name:var(--font-mono)] text-xs uppercase tracking-[0.14em] text-[#C9F466]">Products · Built by Coderza</p>
+              <h2 className="mt-3 text-3xl sm:text-4xl font-extrabold tracking-tight text-[#F7F6F3]">Tools for real-world work.</h2>
+              <p className="mt-4 max-w-xl text-base leading-relaxed text-[#BDB6C7]">Explore software products developed to solve practical business needs.</p>
+            </div>
+            <a href={withBasePrefix('/products')} onClick={(e) => { e.preventDefault(); navigate('/products'); }} className="inline-flex items-center gap-2 text-sm font-semibold text-[#C9F466] hover:gap-3 transition-all">View all products <ArrowRight className="h-4 w-4"/></a>
+          </div>
+          <div className="overflow-hidden rounded-2xl border border-white/10 bg-[#21182B]">
+            <div className="grid md:grid-cols-[0.9fr_1.1fr]">
+              <div className="relative min-h-[220px] bg-[radial-gradient(ellipse_at_70%_45%,rgba(112,67,145,0.36),transparent_58%),linear-gradient(135deg,#241A2E,#17101F)] p-7 sm:p-9 flex flex-col justify-between">
+                <div className="absolute inset-0 bg-coderza-grid opacity-35"/>
+                <div className="relative flex items-center gap-3"><span className="grid h-10 w-10 place-items-center rounded-xl bg-[#C9F466] text-[#151817] font-bold">C</span><span className="text-lg font-bold text-white">Counter<span className="text-[#C9F466]">POS</span></span></div>
+                <p className="relative mt-12 max-w-sm text-2xl sm:text-3xl font-extrabold leading-tight text-white">A simpler way to manage your shop.</p>
+              </div>
+              <div className="p-7 sm:p-9 flex flex-col justify-center">
+                <span className="text-xs uppercase tracking-[0.12em] text-[#C9F466]">Windows · Offline point of sale</span>
+                <h3 className="mt-3 text-2xl font-bold text-[#F7F6F3]">CounterPOS</h3>
+                <p className="mt-3 text-sm sm:text-base leading-relaxed text-[#BDB6C7]">An offline point-of-sale application for small and medium-sized shops. Manage sales, stock, customers, suppliers, reports and Google Drive backups.</p>
+                <div className="mt-6 flex flex-wrap gap-3">
+                  <Button href="/products/counterpos" variant="primary">Explore CounterPOS <ArrowUpRight className="h-4 w-4"/></Button>
+                  <Button href="/products/counterpos/privacy" variant="secondary">Privacy policy</Button>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
       {/* Section 06 — Frequently Asked Questions */}
       <section className="bg-[#17101F] py-16 sm:py-24 lg:py-32">
         <div className="max-w-[1200px] mx-auto px-5 sm:px-6 lg:px-12">
