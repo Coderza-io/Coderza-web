@@ -40,12 +40,13 @@ jobs:
         run: |
           npm run build
           cp dist/index.html dist/404.html
-          mkdir -p dist/products dist/products/counterpos/features dist/products/counterpos/privacy dist/products/counterpos/support
+          mkdir -p dist/products dist/products/counterpos/features dist/products/counterpos/privacy dist/products/counterpos/support dist/products/counterpos/terms
           cp dist/index.html dist/products/index.html
           cp dist/index.html dist/products/counterpos/index.html
           cp dist/index.html dist/products/counterpos/features/index.html
           cp dist/index.html dist/products/counterpos/privacy/index.html
           cp dist/index.html dist/products/counterpos/support/index.html
+          cp dist/index.html dist/products/counterpos/terms/index.html
 
       - name: Configure GitHub Pages
         uses: actions/configure-pages@v5
