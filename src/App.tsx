@@ -9,13 +9,13 @@ import { RouterProvider, useRouter } from './context/RouterContext';
 import { Navbar } from './components/Navbar';
 import { Footer } from './components/Footer';
 import { HomePage } from './pages/HomePage';
+import { Button } from './components/Button';
+
 const ProductsPage = lazy(() => import('./pages/ProductsPage').then((m) => ({ default: m.ProductsPage })));
 const CounterPOSPage = lazy(() => import('./pages/CounterPOSPage').then((m) => ({ default: m.CounterPOSPage })));
 const CounterPOSFeaturesPage = lazy(() => import('./pages/CounterPOSFeaturesPage').then((m) => ({ default: m.CounterPOSFeaturesPage })));
 const CounterPOSPrivacyPage = lazy(() => import('./pages/CounterPOSPrivacyPage').then((m) => ({ default: m.CounterPOSPrivacyPage })));
 const CounterPOSSupportPage = lazy(() => import('./pages/CounterPOSSupportPage').then((m) => ({ default: m.CounterPOSSupportPage })));
-import { Button } from './components/Button';
-
 const ServicesPage = lazy(() =>
   import('./pages/ServicesPage').then((m) => ({ default: m.ServicesPage }))
 );
