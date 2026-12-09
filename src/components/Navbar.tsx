@@ -8,6 +8,7 @@ import { STUDIO_EASE } from './MotionPrimitives';
 const NAV_LINKS = [
   { label: 'Home', href: '/' },
   { label: 'Services', href: '/services' },
+  { label: 'Products', href: '/products' },
   { label: 'About', href: '/about' },
   { label: 'Contact', href: '/contact' },
 ];
