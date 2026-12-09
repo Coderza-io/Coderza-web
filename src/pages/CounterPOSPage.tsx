@@ -74,6 +74,19 @@ export function CounterPOSPage() {
             <div className="rounded-2xl border border-white/10 bg-[#21182B] p-6"><ShieldCheck className="text-[#C9F466]"/><h3 className="mt-4 font-bold text-white">Offline POS workflow</h3><p className="mt-2 text-sm leading-relaxed text-[#BDB6C7]">Core point-of-sale work is designed to operate without a continuous internet connection.</p></div>
             <div className="rounded-2xl border border-white/10 bg-[#21182B] p-6"><CloudUpload className="text-[#C9F466]"/><h3 className="mt-4 font-bold text-white">Google Drive backups</h3><p className="mt-2 text-sm leading-relaxed text-[#BDB6C7]">Connect a Google Account to upload CounterPOS backup files to your Drive.</p></div>
           </div>
+          <div className="mt-10 rounded-2xl border border-white/10 bg-[#21182B] p-6 sm:p-8">
+            <div className="flex flex-col sm:flex-row sm:items-center sm:justify-between gap-5">
+              <div>
+                <p className="font-[family-name:var(--font-mono)] text-xs uppercase tracking-[0.14em] text-[#C9F466]">Legal &amp; transparency</p>
+                <h3 className="mt-2 text-xl font-bold text-white">Review our policies before using CounterPOS.</h3>
+                <p className="mt-2 text-sm text-[#BDB6C7]">Learn how your information is handled and the terms that apply when using the application.</p>
+              </div>
+              <div className="flex flex-wrap gap-3">
+                <Button href="/products/counterpos/privacy" variant="secondary">View privacy policy</Button>
+                <Button href="/products/counterpos/terms" variant="primary">View terms of service</Button>
+              </div>
+            </div>
+          </div>
           <div className="mt-10 rounded-2xl border border-[#C9F466]/20 bg-[#241A2E] p-6 sm:p-8">
             <div className="flex flex-col sm:flex-row sm:items-center sm:justify-between gap-5">
               <div><h3 className="text-xl font-bold text-white">Questions about CounterPOS?</h3><p className="mt-2 text-sm text-[#BDB6C7]">Our support team can help with product enquiries and privacy questions.</p></div>
