@@ -42,6 +42,7 @@ export function Footer() {
               {[
                 { label: 'Home', href: '/' },
                 { label: 'Services', href: '/services' },
+                { label: 'Products', href: '/products' },
                 { label: 'About', href: '/about' },
                 { label: 'Contact', href: '/contact' },
               ].map((item) => (
@@ -92,6 +93,9 @@ export function Footer() {
             </h3>
             <ul className="flex flex-wrap items-center gap-x-5 gap-y-2 lg:block lg:space-y-1 text-sm">
               <li className="lg:py-1.5">{STUDIO_CONTACT.location}</li>
+              <li>
+                <a href={withBasePrefix('/products/counterpos/privacy')} onClick={(e) => handleNav(e, '/products/counterpos/privacy')} className="inline-block py-1.5 hover:text-[#C9F466] transition-colors">CounterPOS Privacy</a>
+              </li>
               <li>
                 <a
                   href={withBasePrefix('/privacy')}
