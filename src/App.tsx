@@ -16,6 +16,7 @@ const CounterPOSPage = lazy(() => import('./pages/CounterPOSPage').then((m) => (
 const CounterPOSFeaturesPage = lazy(() => import('./pages/CounterPOSFeaturesPage').then((m) => ({ default: m.CounterPOSFeaturesPage })));
 const CounterPOSPrivacyPage = lazy(() => import('./pages/CounterPOSPrivacyPage').then((m) => ({ default: m.CounterPOSPrivacyPage })));
 const CounterPOSSupportPage = lazy(() => import('./pages/CounterPOSSupportPage').then((m) => ({ default: m.CounterPOSSupportPage })));
+const CounterPOSTermsPage = lazy(() => import('./pages/CounterPOSTermsPage').then((m) => ({ default: m.CounterPOSTermsPage })));
 const ServicesPage = lazy(() =>
   import('./pages/ServicesPage').then((m) => ({ default: m.ServicesPage }))
 );
@@ -73,6 +74,7 @@ function AppRoutes() {
     if (path === '/products/counterpos/features') return <CounterPOSFeaturesPage />;
     if (path === '/products/counterpos/privacy') return <CounterPOSPrivacyPage />;
     if (path === '/products/counterpos/support') return <CounterPOSSupportPage />;
+    if (path === '/products/counterpos/terms') return <CounterPOSTermsPage />;
     return <NotFoundPage />;
   };
 
