@@ -36,6 +36,7 @@ const ROUTE_META: Record<string, { title: string; description: string }> = {
   '/products/counterpos/features': { title: 'CounterPOS Features — Sales, Stock and Backups', description: 'Explore CounterPOS sales, inventory, customer, supplier, reporting and Google Drive backup features.' },
   '/products/counterpos/privacy': { title: 'CounterPOS Privacy Policy — Coderza', description: 'How CounterPOS handles shop information and Google Drive backup data.' },
   '/products/counterpos/support': { title: 'CounterPOS Support — Coderza', description: 'Contact Coderza for CounterPOS product, technical and privacy support.' },
+  '/products/counterpos/terms': { title: 'CounterPOS Terms of Service — Coderza', description: 'Terms and conditions for using the CounterPOS Windows point-of-sale application.' },
   '/privacy': {
     title: 'Privacy Policy — Coderza Digital Studio',
     description:
