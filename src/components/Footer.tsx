@@ -97,6 +97,9 @@ export function Footer() {
                 <a href={withBasePrefix('/products/counterpos/privacy')} onClick={(e) => handleNav(e, '/products/counterpos/privacy')} className="inline-block py-1.5 hover:text-[#C9F466] transition-colors">CounterPOS Privacy</a>
               </li>
               <li>
+                <a href={withBasePrefix('/products/counterpos/terms')} onClick={(e) => handleNav(e, '/products/counterpos/terms')} className="inline-block py-1.5 hover:text-[#C9F466] transition-colors">CounterPOS Terms</a>
+              </li>
+              <li>
                 <a
                   href={withBasePrefix('/privacy')}
                   onClick={(e) => handleNav(e, '/privacy')}
