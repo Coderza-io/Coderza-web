@@ -29,6 +29,9 @@ export interface StudioValue {
 
 export const STUDIO_CONTACT = {
   email: 'hello.coderza@gmail.com',
+  phone: '0702164559',
+  phoneIntl: '+94702164559',
+  whatsappUrl: 'https://wa.me/94702164559',
   facebookUrl: 'https://www.facebook.com/share/1EDREWviFx/?mibextid=wwXIfr',
   location: 'Sri Lanka',
   tagline: 'Ideas into impact.',
