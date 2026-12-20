@@ -313,7 +313,7 @@ export function HomePage() {
             <div className="grid md:grid-cols-[0.9fr_1.1fr]">
               <div className="relative min-h-[220px] bg-[radial-gradient(ellipse_at_70%_45%,rgba(112,67,145,0.36),transparent_58%),linear-gradient(135deg,#241A2E,#17101F)] p-7 sm:p-9 flex flex-col justify-between">
                 <div className="absolute inset-0 bg-coderza-grid opacity-35"/>
-                <div className="relative flex items-center gap-3"><span className="grid h-10 w-10 place-items-center rounded-xl bg-[#C9F466] text-[#151817] font-bold">C</span><span className="text-lg font-bold text-white">Counter<span className="text-[#C9F466]">POS</span></span></div>
+                <div className="relative"><img src="/counterpos-logo.png" alt="CounterPOS" className="h-20 sm:h-24 w-auto max-w-[260px] object-contain object-left" loading="lazy" /></div>
                 <p className="relative mt-12 max-w-sm text-2xl sm:text-3xl font-extrabold leading-tight text-white">A simpler way to manage your shop.</p>
               </div>
               <div className="p-7 sm:p-9 flex flex-col justify-center">
