@@ -19,7 +19,7 @@ export function CounterPOSPage() {
         <div className="pointer-events-none absolute inset-0 bg-coderza-hero-grid opacity-45" />
         <div className="pointer-events-none absolute -right-40 top-0 h-[520px] w-[520px] rounded-full border border-[#C9F466]/10" />
         <div className="relative max-w-[1200px] mx-auto px-5 sm:px-6 lg:px-12 py-20 sm:py-28 lg:py-32">
-          <div className="mb-7 text-2xl"><CounterPOSBrand /></div>
+          <div className="mb-7"><img src="/counterpos-logo.png" alt="CounterPOS" className="h-20 sm:h-24 w-auto max-w-[280px] object-contain object-left" /></div>
           <div className="max-w-4xl">
             <div className="inline-flex items-center gap-2 rounded-full border border-[#C9F466]/25 bg-[#C9F466]/10 px-3 py-1.5 text-xs font-medium text-[#C9F466]">
               <Monitor size={14}/> Windows application <span className="text-white/35">·</span> Offline point of sale
@@ -51,6 +51,14 @@ export function CounterPOSPage() {
                 </div>
               ))}
             </div>
+          </div>
+        </div>
+      </section>
+
+      <section className="bg-[#21182B] border-y border-white/10 py-12 sm:py-16">
+        <div className="max-w-[1200px] mx-auto px-5 sm:px-6 lg:px-12">
+          <div className="overflow-hidden rounded-2xl border border-white/10 bg-[#17101F]">
+            <img src="/counterpos-ad.png" alt="CounterPOS product advertisement" className="block h-auto w-full object-contain" loading="lazy" />
           </div>
         </div>
       </section>
