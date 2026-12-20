@@ -34,7 +34,6 @@ export function CounterPOSPage() {
               <Button href="/products/counterpos/features" variant="primary" size="lg">Explore features <ArrowRight size={17}/></Button>
               <Button href="/products/counterpos/support" variant="secondary" size="lg">Contact support</Button>
             </div>
-            <div className="mt-7"><p className="text-3xl font-bold text-[#C9F466]">Rs. 3,990</p><p className="mt-1 text-sm text-[#BDB6C7]">Full system · No monthly or hidden charges</p></div>
             <p className="mt-5 text-xs text-[#8F849B]">Developed by Coderza · Sri Lanka</p>
           </div>
           <div className="mt-14 rounded-2xl border border-white/10 bg-[#21182B]/90 p-4 sm:p-6 shadow-2xl">
