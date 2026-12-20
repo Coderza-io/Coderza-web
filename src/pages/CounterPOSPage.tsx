@@ -1,5 +1,6 @@
 import React from 'react';
 import { ArrowRight, ArrowUpRight, BarChart3, Boxes, CloudUpload, Database, FileBarChart, Monitor, ShieldCheck, ShoppingCart, Truck, Users } from 'lucide-react';
+import { CounterPOSBrand } from '../components/CounterPOSBrand';
 import { Button } from '../components/Button';
 
 const features = [
@@ -18,6 +19,7 @@ export function CounterPOSPage() {
         <div className="pointer-events-none absolute inset-0 bg-coderza-hero-grid opacity-45" />
         <div className="pointer-events-none absolute -right-40 top-0 h-[520px] w-[520px] rounded-full border border-[#C9F466]/10" />
         <div className="relative max-w-[1200px] mx-auto px-5 sm:px-6 lg:px-12 py-20 sm:py-28 lg:py-32">
+          <div className="mb-7 text-2xl"><CounterPOSBrand /></div>
           <div className="max-w-4xl">
             <div className="inline-flex items-center gap-2 rounded-full border border-[#C9F466]/25 bg-[#C9F466]/10 px-3 py-1.5 text-xs font-medium text-[#C9F466]">
               <Monitor size={14}/> Windows application <span className="text-white/35">·</span> Offline point of sale
