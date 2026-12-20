@@ -1,5 +1,5 @@
 import React, { useState } from 'react';
-import { Check, Copy, Mail, MessageSquare, ExternalLink } from 'lucide-react';
+import { Check, Copy, Mail, MessageSquare, ExternalLink, Phone } from 'lucide-react';
 import { STUDIO_CONTACT } from '../data/studioData';
 
 export function ContactPage() {
@@ -96,6 +96,14 @@ export function ContactPage() {
         <div className="mt-14 grid grid-cols-1 lg:grid-cols-12 gap-10 lg:gap-12 items-start">
           {/* Left: Direct Verified Channels */}
           <div className="lg:col-span-5 space-y-6">
+            <div className="rounded-2xl bg-[#241A2E] border border-[#30203D] p-7">
+              <div className="flex items-center gap-3"><Phone className="w-5 h-5 text-[#C9F466]" aria-hidden="true"/><h2 className="text-lg font-bold text-[#F7F6F3]">Call or WhatsApp</h2></div>
+              <p className="mt-3 text-sm text-[#BDB6C7]">{STUDIO_CONTACT.phone}</p>
+              <div className="mt-5 flex flex-wrap gap-3">
+                <a href={`tel:${STUDIO_CONTACT.phoneIntl}`} className="rounded-xl bg-[#C9F466] px-5 py-3 text-sm font-semibold text-[#151817]">Call us</a>
+                <a href={STUDIO_CONTACT.whatsappUrl} target="_blank" rel="noopener noreferrer" className="rounded-xl border border-white/20 px-5 py-3 text-sm font-semibold text-white">WhatsApp</a>
+              </div>
+            </div>
             <div className="rounded-2xl bg-[#241A2E] border border-[#30203D] p-7">
               <div className="flex items-center gap-3">
                 <Mail className="w-5 h-5 text-[#C9F466]" aria-hidden="true" />
