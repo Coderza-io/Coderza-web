@@ -73,6 +73,8 @@ export function Footer() {
                   {STUDIO_CONTACT.email}
                 </a>
               </li>
+              <li><a className="inline-block py-1.5 hover:text-[#C9F466]" href={`tel:${STUDIO_CONTACT.phoneIntl}`}>Call: {STUDIO_CONTACT.phone}</a></li>
+              <li><a className="inline-block py-1.5 hover:text-[#C9F466]" href={STUDIO_CONTACT.whatsappUrl} target="_blank" rel="noopener noreferrer">WhatsApp: {STUDIO_CONTACT.phone}</a></li>
               <li>
                 <a
                   href={STUDIO_CONTACT.facebookUrl}
